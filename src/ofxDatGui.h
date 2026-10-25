@@ -21,6 +21,7 @@
 */
 
 #pragma once
+using namespace std;
 #include "ofxDatGuiGroups.h"
 #include "ofxDatGuiControls.h"
 

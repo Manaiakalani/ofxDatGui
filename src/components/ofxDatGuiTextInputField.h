@@ -21,6 +21,7 @@
 */
 
 #pragma once
+using namespace std;
 #include "ofxDatGuiIntObject.h"
 
 class ofxDatGuiTextInputField : public ofxDatGuiInteractiveObject{

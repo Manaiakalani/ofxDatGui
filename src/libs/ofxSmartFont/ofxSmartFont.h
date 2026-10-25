@@ -22,6 +22,7 @@
 */
 
 #pragma once
+using namespace std;
 #include "ofTrueTypeFont.h"
 
 class ofxSmartFont {

@@ -21,6 +21,7 @@
 */
 
 #pragma once
+using namespace std;
 #include "ofxDatGuiThemes.h"
 #include "ofxDatGuiEvents.h"
 #include "ofxDatGuiConstants.h"

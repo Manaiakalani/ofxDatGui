@@ -23,6 +23,7 @@
 
 
 #include "ofxSmartFont.h"
+#include "ofVboMesh.h"
 std::vector<std::shared_ptr<ofxSmartFont>> ofxSmartFont::mFonts;
 
 /*
@@ -31,7 +32,16 @@ std::vector<std::shared_ptr<ofxSmartFont>> ofxSmartFont::mFonts;
 
 void ofxSmartFont::draw(std::string s, int x, int y)
 {
-    ttf.drawString(s, x, y);
+    // Own VBO per label. OF's ofTrueTypeFont::drawString uploads into the
+    // renderer-wide meshVbo, and this app draws many labels per frame from
+    // two windows that share a GL 4.3 context. Those draws alias, so each
+    // label came out as the previous string. ofVboMesh::draw uses the mesh's
+    // own buffer. The no-arg draw() falls back to the shared ofMesh path.
+    ofVboMesh _m = ttf.getStringMesh(s, x, y);
+    const ofTexture& _t = ttf.getFontTexture();
+    _t.bind();
+    _m.draw(OF_MESH_FILL);
+    _t.unbind();
 }
 
 std::string ofxSmartFont::name()

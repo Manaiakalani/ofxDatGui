@@ -21,6 +21,7 @@
 */
 
 #pragma once
+using namespace std;
 #include "ofxDatGuiComponent.h"
 
 class ofxDatGui2dPad : public ofxDatGuiComponent {

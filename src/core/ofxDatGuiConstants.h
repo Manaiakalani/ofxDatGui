@@ -21,6 +21,7 @@
 */
 
 #pragma once
+using namespace std;
 
 enum class ofxDatGuiAnchor
 {

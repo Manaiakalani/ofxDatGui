@@ -21,6 +21,7 @@
 */
 
 #pragma once
+using namespace std;
 #include "ofMain.h"
 #include "ofxSmartFont.h"
 

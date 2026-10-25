@@ -21,6 +21,7 @@
 */
 
 #pragma once
+using namespace std;
 
 class ofxDatGuiButton;
 class ofxDatGuiToggle;

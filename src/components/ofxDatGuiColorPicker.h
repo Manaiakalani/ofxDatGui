@@ -21,6 +21,7 @@
 */
 
 #pragma once
+using namespace std;
 #include "ofxDatGuiTextInput.h"
 
 class ofxDatGuiColorPicker : public ofxDatGuiTextInput {
